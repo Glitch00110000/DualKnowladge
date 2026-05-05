@@ -1,1 +1,4 @@
-Mechaniky: [[Mechaniky nápady, zoznam]]
+Interactable: [[Interactable]]
+General: [[General]]
+Enviroment: [[Enviroment]]
+Player: [[Player]]
