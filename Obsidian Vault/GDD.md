@@ -1,0 +1,1 @@
+Mechaniky: [[Mechaniky nápady, zoznam]]
